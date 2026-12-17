@@ -81,3 +81,5 @@ logs/
 *.bak
 *.tmp
 .cache/
+
+.claude/
